@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RapidFire - Test your web development knowledge with a fun timed quiz.">
+    <title>RapidFire | Web Development Quiz</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                RapidFire
+            </a>
+            <span class="header-tag">WEB DEV QUIZ</span>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <!-- Quiz introduction -->
+        <section class="intro-section" id="introSection">
+            <div class="intro-badge">⚡ THE ULTIMATE QUICK QUIZ</div>
+
+            <h1>Think fast.<br><span>Answer faster.</span></h1>
+
+            <p class="intro-description">
+                Challenge your web development knowledge.
+                Answer 12 questions before the clock runs out!
+            </p>
+
+            <div class="quiz-info">
+                <div class="info-item">
+                    <span class="info-icon">❓</span>
+                    <strong>12</strong>
+                    <small>Questions</small>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">⏱️</span>
+                    <strong>15 sec</strong>
+                    <small>Per question</small>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">🏆</span>
+                    <strong>100%</strong>
+                    <small>Challenge</small>
+                </div>
+            </div>
+
+            <button class="primary-btn" id="startBtn">
+                Start Quiz <span>→</span>
+            </button>
+
+            <p class="best-score">
+                🏆 Your best score: <span id="introBestScore">0 / 12</span>
+            </p>
+        </section>
+
+        <!-- Quiz screen -->
+        <section class="quiz-section" id="quizSection" hidden>
+
+            <div class="quiz-topbar">
+                <span class="question-counter" id="questionCounter">
+                    QUESTION 1 / 12
+                </span>
+
+                <div class="timer" id="timer">
+                    <span>⏱</span>
+                    <strong id="timeLeft">15</strong>
+                    <small>SEC</small>
+                </div>
+            </div>
+
+            <div class="timer-track">
+                <div class="timer-fill" id="timerFill"></div>
+            </div>
+
+            <div class="quiz-progress">
+                <span id="progressText">Progress</span>
+                <span id="scoreText">Score: 0</span>
+            </div>
+
+            <div class="question-card">
+                <span class="question-category">WEB DEVELOPMENT</span>
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+                <div class="options-container" id="optionsContainer">
+                    <!-- Answer options are added by JavaScript -->
+                </div>
+
+                <p class="answer-feedback" id="answerFeedback" aria-live="polite"></p>
+
+                <button class="next-btn" id="nextBtn" disabled>
+                    Next Question →
+                </button>
+            </div>
+        </section>
+
+        <!-- Results screen -->
+        <section class="results-section" id="resultsSection" hidden>
+
+            <div class="results-icon" id="resultsIcon">🏆</div>
+
+            <span class="results-label">QUIZ COMPLETED</span>
+
+            <h1 id="resultsTitle">Great job!</h1>
+
+            <p class="results-description" id="resultsDescription">
+                Here is how you performed.
+            </p>
+
+            <div class="final-score-card">
+                <span>YOUR FINAL SCORE</span>
+                <strong id="finalScore">0 / 12</strong>
+                <div class="score-percentage" id="scorePercentage">0%</div>
+            </div>
+
+            <div class="score-details">
+                <div class="score-detail correct-detail">
+                    <strong id="correctCount">0</strong>
+                    <span>Correct</span>
+                </div>
+
+                <div class="score-detail wrong-detail">
+                    <strong id="wrongCount">0</strong>
+                    <span>Wrong / Skipped</span>
+                </div>
+            </div>
+
+            <p class="high-score-message" id="highScoreMessage"></p>
+
+            <button class="primary-btn" id="restartBtn">
+                <span>↻</span> Play Again
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Made with ⚡ for curious minds.</p>
+        <p>© <span id="currentYear"></span> RapidFire</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
